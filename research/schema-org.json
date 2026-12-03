@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "EntertainmentBusiness",
+  "name": "Футурамия",
+  "alternateName": "Парк интерактивных приключений «Футурамия»",
+  "description": "Парк интерактивных приключений и организация детских дней рождения в Сыктывкаре. 150 м² аттракционов только для вашей компании: интерактивный пол, живые рисунки, стена Just Dance, живая стена-тир, лазерный лабиринт, банкетная зона и фотозона.",
+  "telephone": "+7-912-557-48-85",
+  "priceRange": "8900–28900 ₽",
+  "currenciesAccepted": "RUB",
+  "paymentAccepted": "Наличные, банковская карта, банковский перевод",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Октябрьский проспект, 156, 2 этаж, торговая галерея «Мир»",
+    "addressLocality": "Сыктывкар",
+    "addressRegion": "Республика Коми",
+    "postalCode": "167000",
+    "addressCountry": "RU"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 61.680679,
+    "longitude": 50.808324
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:00",
+      "closes": "22:00"
+    }
+  ],
+  "sameAs": [
+    "https://vk.com/futuramiasykt",
+    "https://yandex.ru/maps/org/futuramiya/125870247728/"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.9,
+    "bestRating": 5,
+    "worstRating": 1,
+    "ratingCount": 52,
+    "reviewCount": 24
+  },
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Парковка",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Оплата картой",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Подарочный сертификат",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Предварительная запись",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Аренда лофта",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Персонал для мероприятий",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Аквагрим",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Доступность для инвалидной коляски",
+      "value": false
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Аренда парка без анимационной программы",
+      "description": "Аренда всего парка на 2,5 часа с доступом ко всем аттракционам, банкетной зоной, инструктором и фотозоной.",
+      "price": 8900,
+      "priceCurrency": "RUB",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "VR-приключение на Футурамии",
+      "description": "Аренда парка на 2 часа, 4 VR-шлема, командные игры и сопровождение администратора.",
+      "price": 9900,
+      "priceCurrency": "RUB",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Межгалактические приключения",
+      "description": "Квест для детей 5–10 лет с аниматором, лазерным лабиринтом и световыми браслетами.",
+      "price": 13900,
+      "priceCurrency": "RUB",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "GAME-КВЕСТ",
+      "description": "Квест по мотивам Roblox, Minecraft и Brawl Stars: Nerf, ростовая кукла и лазерный лабиринт.",
+      "price": 14900,
+      "priceCurrency": "RUB",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Игра в Кальмара",
+      "description": "Тематический квест для подростков по мотивам сериала.",
+      "price": 15900,
+      "priceCurrency": "RUB",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Единорого-рамия",
+      "description": "Премиальная программа с квестом, тортом-единорогом, кенди-баром, фотографом и видео.",
+      "price": 28900,
+      "priceCurrency": "RUB",
+      "availability": "https://schema.org/InStock"
+    }
+  ]
+}
